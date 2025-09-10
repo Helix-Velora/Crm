@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dental CRM PWA</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#2c3e50">
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('service-worker.js')
+      .then(function() { console.log("Service Worker Registered"); });
+    }
+  </script>
+</head>
+<body style="font-family: Arial; background:#f4f6f8; margin:0; padding:20px;">
+  <h1>Dental CRM PWA</h1>
+  <p>Bu uygulama iPhone ana ekranına eklenebilir.</p>
+  <p>AdminCan, Bahadır, Buse, Gamze kullanıcıları ile giriş yapabilirsin (şifre: 1234).</p>
+</body>
+</html>
